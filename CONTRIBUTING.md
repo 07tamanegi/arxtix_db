@@ -41,6 +41,7 @@
 ## 3. 規則
 ### 3-1.branch
 `<type>/<target>-<description>`
+
 |type|用途|
 |---|---|
 |feature|新設定の追加|
@@ -55,9 +56,13 @@
 
 ### 3-2.issue
 `<type>: <内容>`
+
 typeはbranchのものにquestion, discussionを加えたもの
+
 内容は日本語で記述する
+
 原則として以下を記載する
+
 - 概要
 - 変更・検討の目的
 - 対象となる設定
@@ -68,7 +73,9 @@ typeはbranchのものにquestion, discussionを加えたもの
 
 ### 3-3.Pull Request
 `<type>: <内容>(#issue番号)`
+
 原則として以下を記載する
+
 - 変更の概要
 - 変更理由
 - 変更対象ファイル
@@ -87,9 +94,11 @@ typeはbranchのものにquestion, discussionを加えたもの
 
 ### 3-4.Commit
 `<type>(<scope>): <説明>`
+
 typeはbranchのものと同様
+
 scopeには変更対象の分野を指定する
-原則
+
 - 説明は日本語で記述する
 - 1Commitにつき1つの論理的な変更を扱う
 
