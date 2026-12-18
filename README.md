@@ -1,4 +1,4 @@
-# Ouland Database
+# ARXTIX Database
 架空国家の情報を体系的に管理するデータベースです
 
 ## Overview
@@ -10,24 +10,19 @@
 本データベースでは以下の情報を取り扱います
 - Countries - 国家情報
 - Organizations - 国際組織・国内組織
-- Geography - 地理・地域・都市
-- Politics - 政治・行政・選挙
-- Economy - 経済・通貨・産業
-- Military - 軍事・国防
 - History - 歴史・年表
 - Culture - 言語・文化・社会
 
 ## Data Format
-各種情報はMarkdownおよびJSON形式で管理します
+各種情報はMarkdownおよびYAML形式で管理します
 - Markdown: 詳細な設定・解説
-- JSON: 構造化されたデータ
+- YAML: 構造化されたデータ
 - PNG / SVG: 国旗・地図などの画像
 
 ## Contributing
 本プロジェクトへの貢献を歓迎します
 
-データの追加・修正を行う場合は、以下のガイドラインを確認してください
-[CONTRIBUTING](CONTRIBUTING.md)
+データの追加・修正を行う場合は、[ガイドライン](CONTRIBUTING.md)を確認してください
 
 ## Disclaimer
 本リポジトリに掲載されている国家・組織・人物・地理・歴史などは特別な記載がない限り架空のものです
