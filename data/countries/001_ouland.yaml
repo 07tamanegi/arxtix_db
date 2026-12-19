@@ -15,9 +15,6 @@ metadata:
     - countries/001_ouland/main.md
     - countries/001_ouland/politics.md
     - countries/001_ouland/history.md
-  notes:
-    - "正式国名について、main.mdは「アウランド共和国」、history.mdは「アウランド共和国連邦」と記載している。名称の統一が必要。"
-    - "このファイルは既存記事の情報を構造化した初版であり、未記載の設定を補完していない。"
 
 names:
   official_ja: アウランド共和国
