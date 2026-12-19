@@ -55,7 +55,7 @@
 - 簡潔な名称にする
 
 ### 3-2.issue
-`<type>: <内容>`
+`<type>: <説明>`
 
 typeはbranchのものにquestion, discussionを加えたもの
 
@@ -72,7 +72,7 @@ typeはbranchのものにquestion, discussionを加えたもの
 - 完了条件
 
 ### 3-3.Pull Request
-`<type>: <内容>(#issue番号)`
+`<type>(<scope>): <説明>(#issue番号)`
 
 原則として以下を記載する
 
