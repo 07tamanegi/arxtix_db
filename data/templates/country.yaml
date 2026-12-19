@@ -1,0 +1,96 @@
+schema_version: "1.0"
+entity_type: country
+id: CTY-XXX
+slug: country-slug
+
+metadata:
+  canon:
+    level: L0
+    revision: open
+    importance: I0
+  consistency: unchecked
+  status: draft
+  last_updated: null
+  source_documents: []
+  notes: []
+
+names:
+  official_ja: null
+  common_ja: null
+  official_en: null
+  historical_or_alternate: []
+  country_code: null
+
+symbols:
+  flag:
+    file: null
+    status: unconfirmed
+  anthem:
+    title: null
+    status: unconfirmed
+
+capital:
+  name_ja: null
+  name_latin: null
+largest_city:
+  name_ja: null
+  name_latin: null
+
+geography:
+  region: null
+  area_km2: null
+  composition: []
+  islands: []
+  climate: []
+
+demographics:
+  population: null
+  population_approximate: null
+  official_language: []
+
+economy:
+  currency:
+    name: null
+    code: null
+  gdp_usd: null
+  gdp_approximate: null
+  gdp_reference_year: null
+
+time:
+  time_zone: null
+
+government:
+  system: null
+  form: null
+  head_of_state:
+    title: null
+    name_ja: null
+    name_latin: null
+  head_of_government:
+    title: null
+    name_ja: null
+    name_latin: null
+  legislature:
+    name: null
+    structure: null
+    seats: null
+    term_years: null
+    election: null
+  judiciary:
+    trial_system: null
+    courts: []
+    constitutional_court: null
+    judicial_review: null
+
+politics:
+  governing_coalition:
+    description: null
+    seats: null
+    majority: null
+  parties: []
+
+history:
+  milestones: []
+  eras: []
+
+unresolved: []

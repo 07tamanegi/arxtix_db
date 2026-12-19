@@ -1,0 +1,273 @@
+schema_version: "1.0"
+entity_type: country
+id: CTY-001
+slug: ouland
+
+metadata:
+  canon:
+    level: L2
+    revision: controlled
+    importance: I3
+  consistency: conflict
+  status: draft
+  last_updated: "2026-12-19"
+  source_documents:
+    - countries/001_ouland/main.md
+    - countries/001_ouland/politics.md
+    - countries/001_ouland/history.md
+
+names:
+  official_ja: アウランド共和国
+  common_ja: アウランド
+  official_en: Republic of Ouland
+  historical_or_alternate:
+    - name: アウランド共和国連邦
+      usage: "history.mdにおける1953年以降の国家名称"
+      consistency: conflict
+  pronunciation:
+    native: "Aulɔnd"
+    ipa_or_guide: "['Aʊlɔnd]"
+  country_code: ROO
+
+symbols:
+  flag:
+    file: countries/001_ouland/national_flag.jpeg
+    status: recorded
+  anthem:
+    title: null
+    status: unconfirmed
+
+capital:
+  name_ja: フサフィェル
+  name_latin: Húsafjöll
+largest_city:
+  name_ja: クローフォード
+  name_latin: ClawFord
+
+geography:
+  region: 北大西洋
+  area_km2: 137300
+  composition:
+    - "本島"
+    - null
+  islands:
+    - name: null
+      status: unconfirmed
+  climate:
+    - area: 国土の大部分
+      type: ツンドラ気候
+    - area: 南側の沿岸
+      type: 西岸海洋性気候
+
+demographics:
+  population: 538000
+  population_approximate: true
+  official_language:
+    - アウランド語
+
+economy:
+  currency:
+    name: ゴン
+    code: null
+  gdp_usd: 33060000000
+  gdp_approximate: true
+  gdp_reference_year: null
+
+time:
+  time_zone: "UTC±0/+1"
+
+government:
+  system: 共和制
+  form: 議会制民主主義
+  head_of_state:
+    title: 大統領
+    name_ja: エーベルハルド・バリエンフェルト
+    name_latin: Eberhard Bergenfeldt
+  head_of_government:
+    title: 首相
+    name_ja: バルトサール・クリストフェション
+    name_latin: Baltsar Christoffersson
+  legislature:
+    name: 国民議会
+    structure: 一院制
+    seats: 75
+    term_years: 4
+    election: 国民による直接選挙
+  judiciary:
+    trial_system: 三審制
+    courts:
+      - 地方裁判所
+      - 控訴裁判所
+      - 最高裁判所
+    constitutional_court: false
+    judicial_review: 全ての裁判所が違憲審査権を保有
+
+politics:
+  governing_coalition:
+    description: "国民党・国民平和党・保守政友党による連立政権"
+    seats: 38
+    majority: true
+  parties:
+    - id: PARTY-001
+      name: 国民党
+      abbreviation: 国民
+      seats: 15
+      in_government: true
+      ideology: 保守自由主義
+      policies:
+        - 財政の健全化
+        - 企業のグローバル化推進
+    - id: PARTY-002
+      name: 民主進歩党
+      abbreviation: 民進
+      seats: 15
+      in_government: false
+      ideology: 中道リベラル
+      policies:
+        - 格差是正
+        - 環境保護
+        - 持続可能な観光
+    - id: PARTY-003
+      name: 国民平和党
+      abbreviation: 平和
+      seats: 13
+      in_government: true
+      ideology: 社会民主主義
+      policies:
+        - 労働者の権利保護
+        - 非武装の堅持
+    - id: PARTY-004
+      name: 保守政友党
+      abbreviation: 保守
+      seats: 10
+      in_government: true
+      ideology: 過激派保守主義
+      policies:
+        - 軍事力の保有
+        - 移民の排除
+        - 犯罪の厳罰化
+    - id: PARTY-005
+      name: 新風党
+      abbreviation: 新風
+      seats: 8
+      in_government: false
+      ideology: リベラルポピュリズム
+      policies:
+        - 直接民主制の採用
+        - AIの活用推進
+    - id: PARTY-006
+      name: 社会維新党
+      abbreviation: 社維
+      seats: 8
+      in_government: false
+      ideology: リバタリアン社会主義
+      policies:
+        - 国家権力の解体
+        - 反大企業政策
+    - id: PARTY-007
+      name: 新社会労働党
+      abbreviation: 社会
+      seats: 5
+      in_government: false
+      ideology: 労働組合主義
+      policies:
+        - ストライキ権の絶対保障
+        - 労働者による漁業資源管理
+    - id: PARTY-008
+      name: 無所属
+      abbreviation: null
+      seats: 1
+      in_government: false
+      ideology: null
+      policies: []
+
+history:
+  milestones:
+    - id: EVT-OU-001
+      name: 第一王国成立
+      date: "12世紀頃"
+      description: "地方勢力の統合により最初のアウランド王国が成立。"
+    - id: EVT-OU-002
+      name: 植民地化
+      date: "16世紀"
+      description: "外国勢力との戦争に敗北し、植民地統治下に入る。"
+    - id: WAR-OU-001
+      name: 第一次独立戦争
+      start_year: 1800
+      end_year: 1820
+      outcome: 独立派の勝利
+      description: "重税・貿易制限への反発、民族意識の高まり、文化的抑圧を背景に独立派と植民地政府が全面戦争を行った。"
+      independence_agreement: フサフィェル独立協定
+      result: "1820年にアウランド共和国の建国が宣言された。"
+    - id: WAR-OU-002
+      name: 北方諸島戦争
+      start_year: 1861
+      end_year: 1865
+      outcome: アウランド側の勝利
+      description: "周辺諸島をめぐる対立から発生し、講和によって複数の島々に対する支配権を獲得した。"
+    - id: WAR-OU-003
+      name: 第一次世界規模戦争
+      start_year: 1908
+      end_year: 1911
+      outcome: アウランド側の敗北
+      description: "アウランドは協力関係に基づいて参戦。敗戦後、海外領土の大部分を失い、外国勢力による直接統治下に置かれた。"
+    - id: EVT-OU-003
+      name: 第二次独立・王国再建
+      year: 1938
+      description: "独立を回復し、立憲君主制を採用するアウランド王国が再建された。"
+    - id: WAR-OU-004
+      name: 第二次世界規模戦争
+      start_year: 1940
+      end_year: 1945
+      belligerent_alignment:
+        side: 協約会議
+        short_name: 協約
+        opposing_side: 統一諸国連合
+        opposing_short_name: 連合
+      ouland_role: "協約側として参戦し、遠征軍を国外へ派遣した。"
+      outcome: 統一諸国連合の勝利
+    - id: EVT-OU-004
+      name: アウランド共和国成立
+      year: 1953
+      date: "1953-01-11"
+      description: "王政が廃止され、共和制へ移行した。正式国名の表記には資料間の不一致がある。"
+
+  eras:
+    - name: 第一王国時代
+      start: "12世紀頃"
+      end: "16世紀"
+    - name: 植民地時代
+      start: "16世紀"
+      end: 1820
+    - name: 第一次共和国時代
+      start: 1820
+      end: 1911
+    - name: 外国直接統治時代
+      start: 1911
+      end: 1938
+    - name: アウランド王国時代
+      start: 1938
+      end: 1953
+    - name: 共和国時代
+      start: 1953
+      end: null
+
+unresolved:
+  - id: Q-OU-001
+    topic: 正式国名
+    issue: "アウランド共和国とアウランド共和国連邦のどちらを正式国名とするか。"
+  - id: Q-OU-002
+    topic: 国歌
+    issue: "国歌の名称・歌詞・制定年が未設定。"
+  - id: Q-OU-003
+    topic: 地理
+    issue: "本島以外の島・列島の正式名称が未設定。"
+  - id: Q-OU-004
+    topic: 経済統計
+    issue: "人口・GDPの基準年が未設定。"
+  - id: Q-OU-005
+    topic: 通貨
+    issue: "ゴンの通貨コード・補助単位が未設定。"
+  - id: Q-OU-006
+    topic: 歴史
+    issue: "第一次世界規模戦争の正式名称、陣営名、参戦経緯の詳細が未確定。"
