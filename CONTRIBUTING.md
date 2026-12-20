@@ -1,6 +1,8 @@
 # Contributing Guide
 このリポジトリへの貢献を歓迎します
 
+現在はベータ運用で、main branchへpushができますが今後変更する予定です
+
 ## 1. 基本ルール
 - 設定データの標準形式はYAMLとする
 - 記事・解説資料にはMarkdownを使用する
